@@ -1,0 +1,120 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "dolly_pull_out",
+  "name": "Slow Pull-Out (Isolation)",
+  "category": "Dolly, Truck & Pedestal",
+  "tags": [
+    "[EMOTIONAL]",
+    "[REVEAL]",
+    "[ENDING]"
+  ],
+  "description": "Retreats smoothly from the hero to reveal rooftop isolation against the skyline.",
+  "cinematography": {
+    "shot_size": "Medium",
+    "lens_mm": 29,
+    "rig_type": "Dolly / Track",
+    "motivation": "Reveal / Foreground Parallax Depth",
+    "lighting_preset": "rembrandt",
+    "continuity_rule": "30\u00b0+ Angle Shift Ready",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "rooftop_skyline",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 6.26,
+    "world_travel_length_m": 6.26,
+    "camera_avg_speed_mps": 1.39,
+    "camera_avg_speed_kmh": 5.0,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 4.5,
+  "fps": 24,
+  "easing": "easeInOutCubic",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.55,
+          2.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          2.4,
+          8.2
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.45,
+          0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.2,
+          0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 40
+      },
+      {
+        "t": 1.0,
+        "v": 50
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

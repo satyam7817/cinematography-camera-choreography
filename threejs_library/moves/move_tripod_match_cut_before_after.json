@@ -1,0 +1,121 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "move_tripod_match_cut_before_after",
+  "name": "Tripod-Locked Match Cut (Before / After)",
+  "category": "Cinematography & Angles",
+  "tags": [
+    "[STATIC]",
+    "[MATCH-CUT]",
+    "[TRANSITION]",
+    "[DOCUMENTARY]"
+  ],
+  "description": "Zero-drift tripod lock-off aligned to architectural symmetry so before/after or multi-face match cuts align pixel-perfect.",
+  "cinematography": {
+    "shot_size": "Wide / Establishing",
+    "lens_mm": 31,
+    "rig_type": "Tripod Lock-Off",
+    "motivation": "In-Camera Transition (Shoot for the Edit)",
+    "lighting_preset": "golden_hour",
+    "continuity_rule": "Tripod-Locked Match Cut",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "dialogue_cafe_studio",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 0.0,
+    "world_travel_length_m": 0.0,
+    "camera_avg_speed_mps": 0.0,
+    "camera_avg_speed_kmh": 0.0,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 3.5,
+  "fps": 24,
+  "easing": "linear",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          0.0,
+          1.65,
+          9.5
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0.0,
+          1.65,
+          9.5
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0.0,
+          2.2,
+          0.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0.0,
+          2.2,
+          0.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 42
+      },
+      {
+        "t": 1.0,
+        "v": 42
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

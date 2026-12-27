@@ -1,0 +1,266 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "oner_battlefield_extraction_15s",
+  "name": "EPIC 18s War-Torn Boulevard Extraction Oner",
+  "category": "Long One-Shot / Oner",
+  "tags": [
+    "[ONER]",
+    "[LONG-TAKE]",
+    "[ACTION]",
+    "[IMMERSIVE]",
+    "[COMBAT]"
+  ],
+  "description": "18s 56-meter 1917-style battlefield oner: low trench push -> weaves past collapsed shells, hedgehogs & searchlights -> 180\u00b0 whip -> high crane extraction.",
+  "cinematography": {
+    "shot_size": "Long (Full Body)",
+    "lens_mm": 21,
+    "rig_type": "Handheld / Shoulder Rig",
+    "motivation": "Visceral Energy / Physical Impact",
+    "lighting_preset": "split_drama",
+    "continuity_rule": "Continuous Move (Safe Line-Cross)",
+    "shake_policy": "Physical / Motivated"
+  },
+  "environment": {
+    "scene_preset": "battlefield_ruins",
+    "subject_motion": "sprint_z_long",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 78.44,
+    "world_travel_length_m": 78.44,
+    "camera_avg_speed_mps": 4.36,
+    "camera_avg_speed_kmh": 15.7,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 6.2,
+    "subject_speed_kmh": 22.3
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 18.0,
+  "fps": 24,
+  "easing": "linear",
+  "subject_motion": "sprint_z_long",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          -3.8,
+          0.9,
+          31.0
+        ]
+      },
+      {
+        "t": 0.1429,
+        "v": [
+          2.2,
+          0.85,
+          20.0
+        ]
+      },
+      {
+        "t": 0.2857,
+        "v": [
+          -2.8,
+          1.4,
+          9.0
+        ]
+      },
+      {
+        "t": 0.4286,
+        "v": [
+          3.0,
+          1.0,
+          -2.0
+        ]
+      },
+      {
+        "t": 0.5714,
+        "v": [
+          -2.6,
+          1.5,
+          -13.0
+        ]
+      },
+      {
+        "t": 0.7143,
+        "v": [
+          2.4,
+          1.3,
+          -22.0
+        ]
+      },
+      {
+        "t": 0.8571,
+        "v": [
+          4.5,
+          3.8,
+          -29.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          12.5,
+          -34.0
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.2,
+          26.0
+        ]
+      },
+      {
+        "t": 0.1429,
+        "v": [
+          -1.0,
+          1.3,
+          16.0
+        ]
+      },
+      {
+        "t": 0.2857,
+        "v": [
+          1.2,
+          1.3,
+          5.0
+        ]
+      },
+      {
+        "t": 0.4286,
+        "v": [
+          -0.8,
+          1.3,
+          -6.0
+        ]
+      },
+      {
+        "t": 0.5714,
+        "v": [
+          1.0,
+          1.35,
+          -16.0
+        ]
+      },
+      {
+        "t": 0.7143,
+        "v": [
+          0,
+          1.4,
+          -26.0
+        ]
+      },
+      {
+        "t": 0.8571,
+        "v": [
+          0,
+          1.3,
+          -28.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.0,
+          -18.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 56
+      },
+      {
+        "t": 0.1429,
+        "v": 64
+      },
+      {
+        "t": 0.2857,
+        "v": 58
+      },
+      {
+        "t": 0.4286,
+        "v": 66
+      },
+      {
+        "t": 0.5714,
+        "v": 56
+      },
+      {
+        "t": 0.7143,
+        "v": 52
+      },
+      {
+        "t": 0.8571,
+        "v": 58
+      },
+      {
+        "t": 1.0,
+        "v": 64
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": -6
+      },
+      {
+        "t": 0.1429,
+        "v": 10
+      },
+      {
+        "t": 0.2857,
+        "v": -12
+      },
+      {
+        "t": 0.4286,
+        "v": 14
+      },
+      {
+        "t": 0.5714,
+        "v": -10
+      },
+      {
+        "t": 0.7143,
+        "v": 6
+      },
+      {
+        "t": 0.8571,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": true,
+    "amplitude": 0.03,
+    "frequency": 4.2
+  }
+}

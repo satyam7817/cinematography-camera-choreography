@@ -1,0 +1,145 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "snorricam_body_mount",
+  "name": "Snorricam (Chest-Mount Subjective)",
+  "category": "Vehicle & POV Rigs",
+  "tags": [
+    "[CHASE]",
+    "[HORROR]",
+    "[DISORIENTATION]",
+    "[POV]"
+  ],
+  "description": "Camera rigidly mounted facing the runner's face while the neon alley rushes behind.",
+  "cinematography": {
+    "shot_size": "POV / Subjective",
+    "lens_mm": 18,
+    "rig_type": "Snorricam / Body Mount",
+    "motivation": "Visceral Energy / Physical Impact",
+    "lighting_preset": "cyber_practical",
+    "continuity_rule": "Maintain Screen Direction",
+    "shake_policy": "Physical / Motivated"
+  },
+  "environment": {
+    "scene_preset": "urban_alley_sprint",
+    "subject_motion": "sprint_z",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 16.0,
+    "world_travel_length_m": 16.0,
+    "camera_avg_speed_mps": 4.0,
+    "camera_avg_speed_kmh": 14.4,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 5.8,
+    "subject_speed_kmh": 20.9
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 4.0,
+  "fps": 24,
+  "easing": "linear",
+  "subject_motion": "sprint_z",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.52,
+          4.7
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          0,
+          1.52,
+          -3.3
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.52,
+          -11.3
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.52,
+          6.0
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          0,
+          1.52,
+          -2.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.52,
+          -10.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 68
+      },
+      {
+        "t": 1.0,
+        "v": 68
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": -3
+      },
+      {
+        "t": 0.3333,
+        "v": 3
+      },
+      {
+        "t": 0.6667,
+        "v": -3
+      },
+      {
+        "t": 1.0,
+        "v": 3
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": true,
+    "amplitude": 0.024,
+    "frequency": 4.2
+  }
+}

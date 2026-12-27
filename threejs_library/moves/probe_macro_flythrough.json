@@ -1,0 +1,136 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "probe_macro_flythrough",
+  "name": "Laowa Probe Macro Fly-Through",
+  "category": "Handheld, Combat & VFX",
+  "tags": [
+    "[VFX]",
+    "[SHOWCASE]",
+    "[TRANSITION]"
+  ],
+  "description": "Skims millimeters over the tactical table surface with extreme wide perspective.",
+  "cinematography": {
+    "shot_size": "Detail / Extreme CU",
+    "lens_mm": 16,
+    "rig_type": "Steadicam / Gimbal",
+    "motivation": "In-Camera Transition (Shoot for the Edit)",
+    "lighting_preset": "split_drama",
+    "continuity_rule": "30\u00b0+ Angle Shift Ready",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "tactical_breach_room",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 4.05,
+    "world_travel_length_m": 4.05,
+    "camera_avg_speed_mps": 1.16,
+    "camera_avg_speed_kmh": 4.2,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 3.5,
+  "fps": 24,
+  "easing": "linear",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          -2.4,
+          1.05,
+          -2.2
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          -0.5,
+          1.02,
+          -2.6
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          1.6,
+          1.12,
+          -2.5
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0.5,
+          0.98,
+          -2.6
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          1.2,
+          1.0,
+          -2.6
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          2.4,
+          1.05,
+          -2.6
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 74
+      },
+      {
+        "t": 1.0,
+        "v": 74
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

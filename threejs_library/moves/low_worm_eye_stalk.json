@@ -1,0 +1,136 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "low_worm_eye_stalk",
+  "name": "Worm's-Eye Ground Stalk",
+  "category": "Handheld, Combat & VFX",
+  "tags": [
+    "[HORROR]",
+    "[TENSION]",
+    "[CHASE]"
+  ],
+  "description": "Glides inches above the alley asphalt looking up to make the runner loom menacingly.",
+  "cinematography": {
+    "shot_size": "Low Angle",
+    "lens_mm": 20,
+    "rig_type": "Steadicam / Gimbal",
+    "motivation": "Subject-Motivated Follow",
+    "lighting_preset": "cyber_practical",
+    "continuity_rule": "Maintain Screen Direction",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "urban_alley_sprint",
+    "subject_motion": "sprint_z",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 15.5,
+    "world_travel_length_m": 15.5,
+    "camera_avg_speed_mps": 3.88,
+    "camera_avg_speed_kmh": 14.0,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 5.8,
+    "subject_speed_kmh": 20.9
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 4.0,
+  "fps": 24,
+  "easing": "linear",
+  "subject_motion": "sprint_z",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          0.2,
+          0.25,
+          7.0
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          0.1,
+          0.28,
+          -1.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          0.25,
+          -8.5
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.55,
+          4.0
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          0,
+          1.55,
+          -4.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.55,
+          -11.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 62
+      },
+      {
+        "t": 1.0,
+        "v": 62
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

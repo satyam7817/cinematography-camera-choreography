@@ -1,0 +1,121 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "overhead_spin_godview",
+  "name": "Overhead 360\u00b0 God-View Spin",
+  "category": "Handheld, Combat & VFX",
+  "tags": [
+    "[HORROR]",
+    "[DISORIENTATION]",
+    "[ANIME]",
+    "[ENDING]"
+  ],
+  "description": "Directly above the subject looking down while rotating a full 360 degrees axially.",
+  "cinematography": {
+    "shot_size": "High Angle",
+    "lens_mm": 26,
+    "rig_type": "Steadicam / Gimbal",
+    "motivation": "Emotional Framing & Tension",
+    "lighting_preset": "rembrandt",
+    "continuity_rule": "30\u00b0+ Angle Shift Ready",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "dojo_combat_arena",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 1.0,
+    "world_travel_length_m": 1.0,
+    "camera_avg_speed_mps": 0.22,
+    "camera_avg_speed_kmh": 0.8,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 4.5,
+  "fps": 24,
+  "easing": "linear",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          6.2,
+          0.08
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          5.2,
+          0.08
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          0.0,
+          0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          0.0,
+          0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 50
+      },
+      {
+        "t": 1.0,
+        "v": 50
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 360
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

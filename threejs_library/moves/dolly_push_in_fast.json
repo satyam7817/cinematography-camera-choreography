@@ -1,0 +1,120 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "dolly_push_in_fast",
+  "name": "Fast Punch-In Dolly",
+  "category": "Dolly, Truck & Pedestal",
+  "tags": [
+    "[ACTION]",
+    "[COMBAT]",
+    "[ANIME]"
+  ],
+  "description": "Rapid physical push-in into a close-up to punctuate an impact or realization.",
+  "cinematography": {
+    "shot_size": "Medium",
+    "lens_mm": 30,
+    "rig_type": "Dolly / Track",
+    "motivation": "Subject-Motivated Follow",
+    "lighting_preset": "rembrandt",
+    "continuity_rule": "Maintain Screen Direction",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "dojo_combat_arena",
+    "subject_motion": "combat_stance",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 4.2,
+    "world_travel_length_m": 4.2,
+    "camera_avg_speed_mps": 3.5,
+    "camera_avg_speed_kmh": 12.6,
+    "subject_type": "humanoid_duel",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 1.8,
+    "subject_speed_kmh": 6.5
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 1.2,
+  "fps": 24,
+  "easing": "easeOutQuart",
+  "subject_motion": "combat_stance",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.5,
+          5.8
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.55,
+          1.6
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.45,
+          0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.55,
+          0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 48
+      },
+      {
+        "t": 1.0,
+        "v": 38
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

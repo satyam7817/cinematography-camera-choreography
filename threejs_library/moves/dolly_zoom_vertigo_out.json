@@ -1,0 +1,120 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "dolly_zoom_vertigo_out",
+  "name": "Reverse Dolly Zoom (Push-In + Zoom-Out)",
+  "category": "Lens & Optical",
+  "tags": [
+    "[HORROR]",
+    "[TENSION]",
+    "[DISORIENTATION]"
+  ],
+  "description": "Dollies forward while widening FOV so the background collapses away from the subject.",
+  "cinematography": {
+    "shot_size": "Medium",
+    "lens_mm": 28,
+    "rig_type": "Dolly / Track",
+    "motivation": "Emotional Framing & Tension",
+    "lighting_preset": "split_drama",
+    "continuity_rule": "30\u00b0+ Angle Shift Ready",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "corridor_hallway",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 5.0,
+    "world_travel_length_m": 5.0,
+    "camera_avg_speed_mps": 1.32,
+    "camera_avg_speed_kmh": 4.8,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 3.8,
+  "fps": 24,
+  "easing": "easeInOutSine",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.55,
+          7.2
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.55,
+          2.2
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.48,
+          0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.48,
+          0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 24
+      },
+      {
+        "t": 1.0,
+        "v": 68
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

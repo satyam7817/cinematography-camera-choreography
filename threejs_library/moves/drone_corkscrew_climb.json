@@ -1,0 +1,209 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "drone_corkscrew_climb",
+  "name": "Drone Vertical Corkscrew Ascent",
+  "category": "Cinema Drone & FPV",
+  "tags": [
+    "[DRONE]",
+    "[AERIAL]",
+    "[ANIME]",
+    "[VFX]"
+  ],
+  "description": "Tightly spirals upward 360 degrees around the central stairwell tower while pitching down.",
+  "cinematography": {
+    "shot_size": "Wide / Establishing",
+    "lens_mm": 22,
+    "rig_type": "FPV / Cinema Drone",
+    "motivation": "Spatial Geography & Scale",
+    "lighting_preset": "rembrandt",
+    "continuity_rule": "30\u00b0+ Angle Shift Ready",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "spiral_stairwell",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 32.08,
+    "world_travel_length_m": 32.08,
+    "camera_avg_speed_mps": 7.13,
+    "camera_avg_speed_kmh": 25.7,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 4.5,
+  "fps": 24,
+  "easing": "easeInOutCubic",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          0.0,
+          1.0,
+          3.4
+        ]
+      },
+      {
+        "t": 0.0833,
+        "v": [
+          1.829,
+          1.708,
+          3.168
+        ]
+      },
+      {
+        "t": 0.1667,
+        "v": [
+          3.392,
+          2.417,
+          1.958
+        ]
+      },
+      {
+        "t": 0.25,
+        "v": [
+          4.175,
+          3.125,
+          0.0
+        ]
+      },
+      {
+        "t": 0.3333,
+        "v": [
+          3.839,
+          3.833,
+          -2.217
+        ]
+      },
+      {
+        "t": 0.4167,
+        "v": [
+          2.346,
+          4.542,
+          -4.063
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          0.0,
+          5.25,
+          -4.95
+        ]
+      },
+      {
+        "t": 0.5833,
+        "v": [
+          -2.604,
+          5.958,
+          -4.511
+        ]
+      },
+      {
+        "t": 0.6667,
+        "v": [
+          -4.734,
+          6.667,
+          -2.733
+        ]
+      },
+      {
+        "t": 0.75,
+        "v": [
+          -5.725,
+          7.375,
+          -0.0
+        ]
+      },
+      {
+        "t": 0.8333,
+        "v": [
+          -5.182,
+          8.083,
+          2.992
+        ]
+      },
+      {
+        "t": 0.9167,
+        "v": [
+          -3.121,
+          8.792,
+          5.405
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          -0.0,
+          9.5,
+          6.5
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.4,
+          0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.2,
+          0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 54
+      },
+      {
+        "t": 1.0,
+        "v": 62
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "oner_battlefield_weave",
+  "name": "Chaotic Battlefield Weave Oner",
+  "category": "Long One-Shot / Oner",
+  "tags": [
+    "[ONER]",
+    "[LONG-TAKE]",
+    "[ACTION]",
+    "[COMBAT]",
+    "[IMMERSIVE]"
+  ],
+  "description": "Ducks low through concrete bunkers and embers, whipping to flanks in close quarters.",
+  "cinematography": {
+    "shot_size": "Long (Full Body)",
+    "lens_mm": 22,
+    "rig_type": "Handheld / Shoulder Rig",
+    "motivation": "Visceral Energy / Physical Impact",
+    "lighting_preset": "split_drama",
+    "continuity_rule": "Continuous Move (Safe Line-Cross)",
+    "shake_policy": "Physical / Motivated"
+  },
+  "environment": {
+    "scene_preset": "battlefield_ruins",
+    "subject_motion": "sprint_z",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 21.78,
+    "world_travel_length_m": 21.78,
+    "camera_avg_speed_mps": 3.35,
+    "camera_avg_speed_kmh": 12.1,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 5.8,
+    "subject_speed_kmh": 20.9
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 6.5,
+  "fps": 24,
+  "easing": "easeInOutCubic",
+  "subject_motion": "sprint_z",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          -2.5,
+          1.4,
+          8.5
+        ]
+      },
+      {
+        "t": 0.25,
+        "v": [
+          1.5,
+          0.85,
+          4.2
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          -2.2,
+          1.55,
+          0.5
+        ]
+      },
+      {
+        "t": 0.75,
+        "v": [
+          1.9,
+          1.0,
+          -3.5
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          -0.8,
+          1.45,
+          -7.5
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.3,
+          6.0
+        ]
+      },
+      {
+        "t": 0.25,
+        "v": [
+          -1.0,
+          1.3,
+          1.5
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          1.2,
+          1.4,
+          -2.0
+        ]
+      },
+      {
+        "t": 0.75,
+        "v": [
+          0,
+          1.3,
+          -6.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.4,
+          -10.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 54
+      },
+      {
+        "t": 0.3333,
+        "v": 62
+      },
+      {
+        "t": 0.6667,
+        "v": 52
+      },
+      {
+        "t": 1.0,
+        "v": 58
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": -8
+      },
+      {
+        "t": 0.25,
+        "v": 10
+      },
+      {
+        "t": 0.5,
+        "v": -12
+      },
+      {
+        "t": 0.75,
+        "v": 8
+      },
+      {
+        "t": 1.0,
+        "v": -4
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": true,
+    "amplitude": 0.036,
+    "frequency": 4.8
+  }
+}

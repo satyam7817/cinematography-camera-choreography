@@ -1,0 +1,157 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "oner_hallway_brawl",
+  "name": "Hallway Brawl Side-Scroll Oner",
+  "category": "Long One-Shot / Oner",
+  "tags": [
+    "[ONER]",
+    "[LONG-TAKE]",
+    "[ACTION]",
+    "[COMBAT]"
+  ],
+  "description": "Continuous lateral side-scroll tracking a fighter down an enclosed industrial corridor.",
+  "cinematography": {
+    "shot_size": "Medium",
+    "lens_mm": 28,
+    "rig_type": "Steadicam / Gimbal",
+    "motivation": "Subject-Motivated Follow",
+    "lighting_preset": "split_drama",
+    "continuity_rule": "Continuous Move (Safe Line-Cross)",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "corridor_hallway",
+    "subject_motion": "hallway_x",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 14.04,
+    "world_travel_length_m": 14.04,
+    "camera_avg_speed_mps": 2.01,
+    "camera_avg_speed_kmh": 7.2,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 2.4,
+    "subject_speed_kmh": 8.6
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 7.0,
+  "fps": 24,
+  "easing": "linear",
+  "subject_motion": "hallway_x",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          -7.0,
+          1.55,
+          3.6
+        ]
+      },
+      {
+        "t": 0.3333,
+        "v": [
+          -2.5,
+          1.45,
+          3.2
+        ]
+      },
+      {
+        "t": 0.6667,
+        "v": [
+          2.5,
+          1.6,
+          3.5
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          7.0,
+          1.5,
+          3.2
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          -7.0,
+          1.4,
+          0
+        ]
+      },
+      {
+        "t": 0.3333,
+        "v": [
+          -2.5,
+          1.4,
+          0
+        ]
+      },
+      {
+        "t": 0.6667,
+        "v": [
+          2.5,
+          1.4,
+          0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          7.0,
+          1.4,
+          0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 46
+      },
+      {
+        "t": 0.5,
+        "v": 48
+      },
+      {
+        "t": 1.0,
+        "v": 46
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

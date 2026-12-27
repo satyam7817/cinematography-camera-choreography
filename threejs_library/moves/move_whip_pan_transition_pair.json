@@ -1,0 +1,161 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "move_whip_pan_transition_pair",
+  "name": "Shoot-for-the-Edit Whip-Pan Exit",
+  "category": "Cinematography & Angles",
+  "tags": [
+    "[PAN]",
+    "[TRANSITION]",
+    "[WHIP-PAN]",
+    "[ACTION]"
+  ],
+  "description": "Smooth character track that accelerates into a planned high-velocity right whip-pan to blend seamlessly into the next shot.",
+  "cinematography": {
+    "shot_size": "Medium",
+    "lens_mm": 28,
+    "rig_type": "Steadicam / Gimbal",
+    "motivation": "In-Camera Transition (Shoot for the Edit)",
+    "lighting_preset": "rembrandt",
+    "continuity_rule": "Maintain Screen Direction",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "dojo_combat_arena",
+    "subject_motion": "combat_stance",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 4.41,
+    "world_travel_length_m": 4.41,
+    "camera_avg_speed_mps": 1.26,
+    "camera_avg_speed_kmh": 4.5,
+    "subject_type": "humanoid_duel",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 1.8,
+    "subject_speed_kmh": 6.5
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 3.5,
+  "fps": 24,
+  "easing": "easeInExpo",
+  "subject_motion": "combat_stance",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          -2.8,
+          1.52,
+          4.2
+        ]
+      },
+      {
+        "t": 0.3333,
+        "v": [
+          -1.0,
+          1.52,
+          4.1
+        ]
+      },
+      {
+        "t": 0.6667,
+        "v": [
+          0.8,
+          1.52,
+          4.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          1.6,
+          1.52,
+          3.9
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0.0,
+          1.45,
+          0.0
+        ]
+      },
+      {
+        "t": 0.3333,
+        "v": [
+          0.0,
+          1.45,
+          0.0
+        ]
+      },
+      {
+        "t": 0.6667,
+        "v": [
+          0.5,
+          1.45,
+          0.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          16.0,
+          1.45,
+          2.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 44
+      },
+      {
+        "t": 0.3333,
+        "v": 44
+      },
+      {
+        "t": 0.6667,
+        "v": 46
+      },
+      {
+        "t": 1.0,
+        "v": 52
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "oner_dojo_duel_climax_15s",
+  "name": "EPIC 18s Grand Shrine & Pagoda Duel Oner",
+  "category": "Long One-Shot / Oner",
+  "tags": [
+    "[ONER]",
+    "[LONG-TAKE]",
+    "[COMBAT]",
+    "[ANIME]",
+    "[ACTION]"
+  ],
+  "description": "18s shrine showdown oner: approaches over koi bridge & under twin Torii -> 270\u00b0 standoff orbit through drifting sakura -> bullet-time clash -> high pagoda crane.",
+  "cinematography": {
+    "shot_size": "Medium",
+    "lens_mm": 26,
+    "rig_type": "Steadicam / Gimbal",
+    "motivation": "Subject-Motivated Follow",
+    "lighting_preset": "rembrandt",
+    "continuity_rule": "Continuous Move (Safe Line-Cross)",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "dojo_combat_arena",
+    "subject_motion": "combat_stance",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 51.19,
+    "world_travel_length_m": 51.19,
+    "camera_avg_speed_mps": 2.84,
+    "camera_avg_speed_kmh": 10.2,
+    "subject_type": "humanoid_duel",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 1.8,
+    "subject_speed_kmh": 6.5
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 18.0,
+  "fps": 24,
+  "easing": "easeInOutSine",
+  "subject_motion": "combat_stance",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.35,
+          17.5
+        ]
+      },
+      {
+        "t": 0.1111,
+        "v": [
+          0,
+          1.45,
+          11.5
+        ]
+      },
+      {
+        "t": 0.2222,
+        "v": [
+          0.4,
+          1.5,
+          5.8
+        ]
+      },
+      {
+        "t": 0.3333,
+        "v": [
+          4.2,
+          1.4,
+          2.2
+        ]
+      },
+      {
+        "t": 0.4444,
+        "v": [
+          3.8,
+          1.5,
+          -2.8
+        ]
+      },
+      {
+        "t": 0.5556,
+        "v": [
+          -1.6,
+          1.2,
+          -3.8
+        ]
+      },
+      {
+        "t": 0.6667,
+        "v": [
+          -3.8,
+          0.95,
+          1.0
+        ]
+      },
+      {
+        "t": 0.7778,
+        "v": [
+          -1.8,
+          1.3,
+          2.2
+        ]
+      },
+      {
+        "t": 0.8889,
+        "v": [
+          1.4,
+          4.8,
+          7.2
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          10.2,
+          14.5
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.8,
+          4.0
+        ]
+      },
+      {
+        "t": 0.1111,
+        "v": [
+          0,
+          1.5,
+          0
+        ]
+      },
+      {
+        "t": 0.2222,
+        "v": [
+          0,
+          1.4,
+          0
+        ]
+      },
+      {
+        "t": 0.3333,
+        "v": [
+          0,
+          1.4,
+          0
+        ]
+      },
+      {
+        "t": 0.4444,
+        "v": [
+          0,
+          1.4,
+          0
+        ]
+      },
+      {
+        "t": 0.5556,
+        "v": [
+          0,
+          1.4,
+          0
+        ]
+      },
+      {
+        "t": 0.6667,
+        "v": [
+          0,
+          1.4,
+          0
+        ]
+      },
+      {
+        "t": 0.7778,
+        "v": [
+          0,
+          1.4,
+          0
+        ]
+      },
+      {
+        "t": 0.8889,
+        "v": [
+          0,
+          1.6,
+          -2.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          2.0,
+          -4.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 44
+      },
+      {
+        "t": 0.1111,
+        "v": 48
+      },
+      {
+        "t": 0.2222,
+        "v": 46
+      },
+      {
+        "t": 0.3333,
+        "v": 52
+      },
+      {
+        "t": 0.4444,
+        "v": 38
+      },
+      {
+        "t": 0.5556,
+        "v": 62
+      },
+      {
+        "t": 0.6667,
+        "v": 50
+      },
+      {
+        "t": 0.7778,
+        "v": 48
+      },
+      {
+        "t": 0.8889,
+        "v": 54
+      },
+      {
+        "t": 1.0,
+        "v": 58
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 0.1111,
+        "v": 0
+      },
+      {
+        "t": 0.2222,
+        "v": -4
+      },
+      {
+        "t": 0.3333,
+        "v": 5
+      },
+      {
+        "t": 0.4444,
+        "v": -10
+      },
+      {
+        "t": 0.5556,
+        "v": 12
+      },
+      {
+        "t": 0.6667,
+        "v": -6
+      },
+      {
+        "t": 0.7778,
+        "v": 0
+      },
+      {
+        "t": 0.8889,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 0.1111,
+        "v": 1.0
+      },
+      {
+        "t": 0.2222,
+        "v": 1.0
+      },
+      {
+        "t": 0.3333,
+        "v": 1.0
+      },
+      {
+        "t": 0.4444,
+        "v": 0.12
+      },
+      {
+        "t": 0.5556,
+        "v": 0.08
+      },
+      {
+        "t": 0.6667,
+        "v": 1.0
+      },
+      {
+        "t": 0.7778,
+        "v": 1.0
+      },
+      {
+        "t": 0.8889,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

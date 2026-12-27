@@ -1,0 +1,120 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "zoom_slow_in",
+  "name": "Slow Optical Zoom In",
+  "category": "Lens & Optical",
+  "tags": [
+    "[TENSION]",
+    "[HORROR]",
+    "[DIALOGUE]"
+  ],
+  "description": "Stationary camera narrows focal length steadily, compressing space without parallax.",
+  "cinematography": {
+    "shot_size": "Low Angle",
+    "lens_mm": 34,
+    "rig_type": "Tripod Lock-Off",
+    "motivation": "Emotional Framing & Tension",
+    "lighting_preset": "golden_hour",
+    "continuity_rule": "180\u00b0 Axis Safe + 30\u00b0 Cut Ready",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "dialogue_cafe_studio",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 0.0,
+    "world_travel_length_m": 0.0,
+    "camera_avg_speed_mps": 0.0,
+    "camera_avg_speed_kmh": 0.0,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 4.0,
+  "fps": 24,
+  "easing": "easeInOutCubic",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.6,
+          5.5
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.6,
+          5.5
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.5,
+          0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.5,
+          0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 55
+      },
+      {
+        "t": 1.0,
+        "v": 22
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

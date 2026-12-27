@@ -1,0 +1,136 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "chase_side_parallel",
+  "name": "High-Speed Side Parallel Chase",
+  "category": "Tracking & Chase",
+  "tags": [
+    "[CHASE]",
+    "[CHASE-ACTION]",
+    "[ACTION]"
+  ],
+  "description": "Tracks laterally alongside a sprinting runner as storefronts and awnings streak past.",
+  "cinematography": {
+    "shot_size": "Long (Full Body)",
+    "lens_mm": 26,
+    "rig_type": "Steadicam / Gimbal",
+    "motivation": "Subject-Motivated Follow",
+    "lighting_preset": "cyber_practical",
+    "continuity_rule": "Maintain Screen Direction",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "urban_alley_sprint",
+    "subject_motion": "sprint_z",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 16.0,
+    "world_travel_length_m": 16.0,
+    "camera_avg_speed_mps": 4.0,
+    "camera_avg_speed_kmh": 14.4,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 5.8,
+    "subject_speed_kmh": 20.9
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 4.0,
+  "fps": 24,
+  "easing": "linear",
+  "subject_motion": "sprint_z",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          3.0,
+          1.35,
+          6.0
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          3.0,
+          1.35,
+          -2.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          3.0,
+          1.35,
+          -10.0
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.35,
+          6.0
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          0,
+          1.35,
+          -2.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.35,
+          -10.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 50
+      },
+      {
+        "t": 1.0,
+        "v": 50
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

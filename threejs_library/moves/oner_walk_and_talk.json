@@ -1,0 +1,169 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "oner_walk_and_talk",
+  "name": "Continuous Walk-and-Talk Oner",
+  "category": "Long One-Shot / Oner",
+  "tags": [
+    "[ONER]",
+    "[LONG-TAKE]",
+    "[DIALOGUE]",
+    "[ESTABLISHING]"
+  ],
+  "description": "Leads backward ahead of walking characters, then swings around to follow them.",
+  "cinematography": {
+    "shot_size": "Wide / Establishing",
+    "lens_mm": 35,
+    "rig_type": "Steadicam / Gimbal",
+    "motivation": "Spatial Geography & Scale",
+    "lighting_preset": "cyber_practical",
+    "continuity_rule": "Continuous Move (Safe Line-Cross)",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "urban_alley_sprint",
+    "subject_motion": "sprint_z",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 12.56,
+    "world_travel_length_m": 12.56,
+    "camera_avg_speed_mps": 1.93,
+    "camera_avg_speed_kmh": 6.9,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 5.8,
+    "subject_speed_kmh": 20.9
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 6.5,
+  "fps": 24,
+  "easing": "easeInOutCubic",
+  "subject_motion": "sprint_z",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          0.6,
+          1.58,
+          3.0
+        ]
+      },
+      {
+        "t": 0.25,
+        "v": [
+          0.8,
+          1.58,
+          -1.5
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          2.5,
+          1.58,
+          -4.5
+        ]
+      },
+      {
+        "t": 0.75,
+        "v": [
+          1.2,
+          1.58,
+          -7.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          -0.4,
+          1.58,
+          -7.8
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.5,
+          6.0
+        ]
+      },
+      {
+        "t": 0.25,
+        "v": [
+          0,
+          1.5,
+          1.0
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          0,
+          1.5,
+          -3.5
+        ]
+      },
+      {
+        "t": 0.75,
+        "v": [
+          0,
+          1.5,
+          -7.5
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.5,
+          -10.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 38
+      },
+      {
+        "t": 1.0,
+        "v": 38
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

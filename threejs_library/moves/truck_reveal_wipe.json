@@ -1,0 +1,120 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "truck_reveal_wipe",
+  "name": "Foreground Wipe Reveal Truck",
+  "category": "Dolly, Truck & Pedestal",
+  "tags": [
+    "[REVEAL]",
+    "[TRANSITION]",
+    "[TENSION]"
+  ],
+  "description": "Slides laterally past a foreground steel corridor bulkhead to uncover the subject.",
+  "cinematography": {
+    "shot_size": "Medium",
+    "lens_mm": 31,
+    "rig_type": "Dolly / Track",
+    "motivation": "In-Camera Transition (Shoot for the Edit)",
+    "lighting_preset": "split_drama",
+    "continuity_rule": "30\u00b0+ Angle Shift Ready",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "corridor_hallway",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 4.0,
+    "world_travel_length_m": 4.0,
+    "camera_avg_speed_mps": 1.25,
+    "camera_avg_speed_kmh": 4.5,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 3.2,
+  "fps": 24,
+  "easing": "easeInOutCubic",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          -2.8,
+          1.6,
+          3.8
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          1.2,
+          1.6,
+          3.8
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.45,
+          0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.45,
+          0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 42
+      },
+      {
+        "t": 1.0,
+        "v": 42
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

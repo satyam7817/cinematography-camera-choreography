@@ -1,0 +1,153 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "move_dan_mace_front_follow_24mm",
+  "name": "24mm Golden-Hour Front Follow (60fps)",
+  "category": "Cinematography & Angles",
+  "tags": [
+    "[TRACKING]",
+    "[CHARACTER]",
+    "[DOCUMENTARY]",
+    "[GOLDEN-HOUR]"
+  ],
+  "description": "Signature 24mm eye-level/low front-follow tracking backward ahead of a moving character in warm backlit golden hour.",
+  "cinematography": {
+    "shot_size": "Medium",
+    "lens_mm": 24,
+    "rig_type": "Steadicam / Gimbal",
+    "motivation": "Subject-Motivated Follow",
+    "lighting_preset": "golden_hour",
+    "continuity_rule": "Maintain Screen Direction",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "urban_alley_sprint",
+    "subject_motion": "sprint_z",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 16.2,
+    "world_travel_length_m": 16.2,
+    "camera_avg_speed_mps": 2.7,
+    "camera_avg_speed_kmh": 9.7,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 5.8,
+    "subject_speed_kmh": 20.9
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 6.0,
+  "fps": 24,
+  "easing": "linear",
+  "subject_motion": "sprint_z",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          -0.45,
+          1.25,
+          3.6
+        ]
+      },
+      {
+        "t": 0.3333,
+        "v": [
+          -0.35,
+          1.22,
+          -1.8
+        ]
+      },
+      {
+        "t": 0.6667,
+        "v": [
+          -0.25,
+          1.25,
+          -7.2
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          -0.3,
+          1.28,
+          -12.6
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0.0,
+          1.45,
+          6.0
+        ]
+      },
+      {
+        "t": 0.3333,
+        "v": [
+          0.0,
+          1.45,
+          0.6
+        ]
+      },
+      {
+        "t": 0.6667,
+        "v": [
+          0.0,
+          1.45,
+          -4.8
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0.0,
+          1.45,
+          -10.2
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 53
+      },
+      {
+        "t": 1.0,
+        "v": 53
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "inception_barrel_roll_360",
+  "name": "Zero-G 360\u00b0 Hallway Barrel Roll",
+  "category": "Handheld, Combat & VFX",
+  "tags": [
+    "[VFX]",
+    "[ANIME]",
+    "[DISORIENTATION]",
+    "[ACTION]"
+  ],
+  "description": "Pushes straight down the ribbed industrial corridor while executing a full 360\u00b0 roll.",
+  "cinematography": {
+    "shot_size": "Medium",
+    "lens_mm": 24,
+    "rig_type": "Steadicam / Gimbal",
+    "motivation": "Emotional Framing & Tension",
+    "lighting_preset": "split_drama",
+    "continuity_rule": "Continuous Move (Safe Line-Cross)",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "corridor_hallway",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 11.0,
+    "world_travel_length_m": 11.0,
+    "camera_avg_speed_mps": 2.2,
+    "camera_avg_speed_kmh": 7.9,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 5.0,
+  "fps": 24,
+  "easing": "linear",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          -5.5,
+          1.55,
+          0.2
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          5.5,
+          1.55,
+          0.2
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          12.0,
+          1.55,
+          0.2
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          12.0,
+          1.55,
+          0.2
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 54
+      },
+      {
+        "t": 1.0,
+        "v": 54
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 360
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

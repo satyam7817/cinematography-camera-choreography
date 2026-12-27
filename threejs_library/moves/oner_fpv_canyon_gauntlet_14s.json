@@ -1,0 +1,362 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "oner_fpv_canyon_gauntlet_14s",
+  "name": "EPIC 18s 180m FPV Canyon Gorge Gauntlet Oner",
+  "category": "Long One-Shot / Oner",
+  "tags": [
+    "[ONER]",
+    "[LONG-TAKE]",
+    "[FPV]",
+    "[DRONE]",
+    "[ACTION]"
+  ],
+  "description": "18s acrobatic FPV canyon oner: dives off cliff rim -> skims river under 3 curved sandstone arches & 5 glowing gates -> inverted power-loop -> corkscrews out.",
+  "cinematography": {
+    "shot_size": "POV / Subjective",
+    "lens_mm": 14,
+    "rig_type": "FPV / Cinema Drone",
+    "motivation": "Spatial Geography & Scale",
+    "lighting_preset": "golden_hour",
+    "continuity_rule": "Continuous Move (Safe Line-Cross)",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "canyon_fpv_course",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 145.74,
+    "world_travel_length_m": 145.74,
+    "camera_avg_speed_mps": 8.1,
+    "camera_avg_speed_kmh": 29.2,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 18.0,
+  "fps": 24,
+  "easing": "linear",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          14.0,
+          22.0,
+          38.0
+        ]
+      },
+      {
+        "t": 0.0909,
+        "v": [
+          4.5,
+          8.5,
+          26.0
+        ]
+      },
+      {
+        "t": 0.1818,
+        "v": [
+          -1.2,
+          2.8,
+          16.0
+        ]
+      },
+      {
+        "t": 0.2727,
+        "v": [
+          1.4,
+          2.2,
+          6.0
+        ]
+      },
+      {
+        "t": 0.3636,
+        "v": [
+          -0.6,
+          2.2,
+          -4.0
+        ]
+      },
+      {
+        "t": 0.4545,
+        "v": [
+          1.2,
+          2.4,
+          -14.0
+        ]
+      },
+      {
+        "t": 0.5455,
+        "v": [
+          -1.0,
+          2.6,
+          -24.0
+        ]
+      },
+      {
+        "t": 0.6364,
+        "v": [
+          0,
+          9.5,
+          -20.0
+        ]
+      },
+      {
+        "t": 0.7273,
+        "v": [
+          0,
+          10.5,
+          -10.0
+        ]
+      },
+      {
+        "t": 0.8182,
+        "v": [
+          0,
+          2.6,
+          2.0
+        ]
+      },
+      {
+        "t": 0.9091,
+        "v": [
+          9.0,
+          7.5,
+          -8.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          19.0,
+          -28.0
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          -1.2,
+          2.8,
+          16.0
+        ]
+      },
+      {
+        "t": 0.0909,
+        "v": [
+          1.4,
+          2.2,
+          6.0
+        ]
+      },
+      {
+        "t": 0.1818,
+        "v": [
+          -0.6,
+          2.2,
+          -4.0
+        ]
+      },
+      {
+        "t": 0.2727,
+        "v": [
+          1.2,
+          2.4,
+          -14.0
+        ]
+      },
+      {
+        "t": 0.3636,
+        "v": [
+          -1.0,
+          2.6,
+          -24.0
+        ]
+      },
+      {
+        "t": 0.4545,
+        "v": [
+          0,
+          4.0,
+          -15.0
+        ]
+      },
+      {
+        "t": 0.5455,
+        "v": [
+          0,
+          3.5,
+          -15.0
+        ]
+      },
+      {
+        "t": 0.6364,
+        "v": [
+          0,
+          3.5,
+          -15.0
+        ]
+      },
+      {
+        "t": 0.7273,
+        "v": [
+          0,
+          3.0,
+          -5.0
+        ]
+      },
+      {
+        "t": 0.8182,
+        "v": [
+          0,
+          2.5,
+          -10.0
+        ]
+      },
+      {
+        "t": 0.9091,
+        "v": [
+          0,
+          3.0,
+          -14.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          2.0,
+          -12.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 78
+      },
+      {
+        "t": 0.0909,
+        "v": 86
+      },
+      {
+        "t": 0.1818,
+        "v": 84
+      },
+      {
+        "t": 0.2727,
+        "v": 86
+      },
+      {
+        "t": 0.3636,
+        "v": 88
+      },
+      {
+        "t": 0.4545,
+        "v": 84
+      },
+      {
+        "t": 0.5455,
+        "v": 82
+      },
+      {
+        "t": 0.6364,
+        "v": 84
+      },
+      {
+        "t": 0.7273,
+        "v": 80
+      },
+      {
+        "t": 0.8182,
+        "v": 78
+      },
+      {
+        "t": 0.9091,
+        "v": 74
+      },
+      {
+        "t": 1.0,
+        "v": 70
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 0.0909,
+        "v": -32
+      },
+      {
+        "t": 0.1818,
+        "v": 36
+      },
+      {
+        "t": 0.2727,
+        "v": -34
+      },
+      {
+        "t": 0.3636,
+        "v": 28
+      },
+      {
+        "t": 0.4545,
+        "v": -24
+      },
+      {
+        "t": 0.5455,
+        "v": 0
+      },
+      {
+        "t": 0.6364,
+        "v": 180
+      },
+      {
+        "t": 0.7273,
+        "v": 180
+      },
+      {
+        "t": 0.8182,
+        "v": 360
+      },
+      {
+        "t": 0.9091,
+        "v": 330
+      },
+      {
+        "t": 1.0,
+        "v": 360
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

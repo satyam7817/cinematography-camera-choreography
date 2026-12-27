@@ -1,0 +1,165 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "chase_weaving_slalom",
+  "name": "Obstacle-Weaving Pursuit",
+  "category": "Tracking & Chase",
+  "tags": [
+    "[CHASE]",
+    "[CHASE-ACTION]",
+    "[FPV]",
+    "[ACTION]"
+  ],
+  "description": "Banks left and right around alley obstacles while chasing a fast-moving runner.",
+  "cinematography": {
+    "shot_size": "POV / Subjective",
+    "lens_mm": 19,
+    "rig_type": "FPV / Cinema Drone",
+    "motivation": "Subject-Motivated Follow",
+    "lighting_preset": "cyber_practical",
+    "continuity_rule": "Maintain Screen Direction",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "urban_alley_sprint",
+    "subject_motion": "sprint_z",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 18.26,
+    "world_travel_length_m": 18.26,
+    "camera_avg_speed_mps": 4.57,
+    "camera_avg_speed_kmh": 16.5,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 5.8,
+    "subject_speed_kmh": 20.9
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 4.0,
+  "fps": 24,
+  "easing": "linear",
+  "subject_motion": "sprint_z",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          -1.4,
+          1.3,
+          9.0
+        ]
+      },
+      {
+        "t": 0.3333,
+        "v": [
+          1.5,
+          1.1,
+          3.5
+        ]
+      },
+      {
+        "t": 0.6667,
+        "v": [
+          -1.4,
+          1.4,
+          -2.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          1.2,
+          1.2,
+          -7.2
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.3,
+          6.0
+        ]
+      },
+      {
+        "t": 0.3333,
+        "v": [
+          0,
+          1.3,
+          0.5
+        ]
+      },
+      {
+        "t": 0.6667,
+        "v": [
+          0,
+          1.3,
+          -4.5
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.3,
+          -10.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 64
+      },
+      {
+        "t": 0.5,
+        "v": 68
+      },
+      {
+        "t": 1.0,
+        "v": 64
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": -12
+      },
+      {
+        "t": 0.3333,
+        "v": 14
+      },
+      {
+        "t": 0.6667,
+        "v": -14
+      },
+      {
+        "t": 1.0,
+        "v": 10
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

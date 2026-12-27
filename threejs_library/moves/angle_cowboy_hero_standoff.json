@@ -1,0 +1,122 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "angle_cowboy_hero_standoff",
+  "name": "Cowboy Shot (Mid-Thigh Shadow-Side Standoff)",
+  "category": "Cinematography & Angles",
+  "tags": [
+    "[ANGLE]",
+    "[COWBOY]",
+    "[WESTERN]",
+    "[COMBAT]",
+    "[TENSION]"
+  ],
+  "description": "Mid-thigh cowboy framing on the shadow side with a subtle dolly push to amplify confrontation tension.",
+  "cinematography": {
+    "shot_size": "Cowboy (Mid-Thigh)",
+    "lens_mm": 38,
+    "rig_type": "Dolly / Track",
+    "motivation": "Emotional Framing & Tension",
+    "lighting_preset": "rembrandt",
+    "continuity_rule": "180\u00b0 Axis Safe + 30\u00b0 Cut Ready",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "dojo_combat_arena",
+    "subject_motion": "combat_stance",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 0.79,
+    "world_travel_length_m": 0.79,
+    "camera_avg_speed_mps": 0.18,
+    "camera_avg_speed_kmh": 0.6,
+    "subject_type": "humanoid_duel",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 1.8,
+    "subject_speed_kmh": 6.5
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 4.5,
+  "fps": 24,
+  "easing": "easeInOutSine",
+  "subject_motion": "combat_stance",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          -1.1,
+          1.18,
+          3.6
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          -0.85,
+          1.16,
+          2.85
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0.0,
+          1.18,
+          0.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0.0,
+          1.22,
+          0.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 36
+      },
+      {
+        "t": 1.0,
+        "v": 34
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

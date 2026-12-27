@@ -1,0 +1,120 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "over_shoulder_push",
+  "name": "Over-the-Shoulder (OTS) Push",
+  "category": "Handheld, Combat & VFX",
+  "tags": [
+    "[DIALOGUE]",
+    "[TENSION]",
+    "[EMOTIONAL]"
+  ],
+  "description": "Frames past foreground partner's shoulder and creeps inward toward the speaker.",
+  "cinematography": {
+    "shot_size": "Medium",
+    "lens_mm": 39,
+    "rig_type": "Steadicam / Gimbal",
+    "motivation": "Emotional Framing & Tension",
+    "lighting_preset": "golden_hour",
+    "continuity_rule": "180\u00b0 Axis Safe + 30\u00b0 Cut Ready",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "dialogue_cafe_studio",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 0.96,
+    "world_travel_length_m": 0.96,
+    "camera_avg_speed_mps": 0.27,
+    "camera_avg_speed_kmh": 1.0,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 3.5,
+  "fps": 24,
+  "easing": "easeInOutCubic",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          1.1,
+          1.6,
+          3.1
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0.95,
+          1.58,
+          2.15
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          -0.1,
+          1.5,
+          0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          -0.1,
+          1.52,
+          0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 36
+      },
+      {
+        "t": 1.0,
+        "v": 32
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

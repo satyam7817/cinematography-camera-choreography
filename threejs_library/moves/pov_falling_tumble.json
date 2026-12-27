@@ -1,0 +1,145 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "pov_falling_tumble",
+  "name": "Knockback / Freefall Tumble POV",
+  "category": "Vehicle & POV Rigs",
+  "tags": [
+    "[POV]",
+    "[ACTION]",
+    "[HORROR]",
+    "[DISORIENTATION]"
+  ],
+  "description": "Camera tumbles backward and rolls wildly across battlefield ruins after a blast.",
+  "cinematography": {
+    "shot_size": "POV / Subjective",
+    "lens_mm": 16,
+    "rig_type": "Handheld / Shoulder Rig",
+    "motivation": "Visceral Energy / Physical Impact",
+    "lighting_preset": "split_drama",
+    "continuity_rule": "30\u00b0+ Angle Shift Ready",
+    "shake_policy": "Physical / Motivated"
+  },
+  "environment": {
+    "scene_preset": "battlefield_ruins",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 6.28,
+    "world_travel_length_m": 6.28,
+    "camera_avg_speed_mps": 2.62,
+    "camera_avg_speed_kmh": 9.4,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 2.4,
+  "fps": 24,
+  "easing": "easeOutQuart",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.6,
+          2.0
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          0.6,
+          2.3,
+          4.5
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          -0.5,
+          0.6,
+          7.5
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.4,
+          0
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          0,
+          1.8,
+          0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.2,
+          0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 65
+      },
+      {
+        "t": 0.5,
+        "v": 82
+      },
+      {
+        "t": 1.0,
+        "v": 72
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 0.5,
+        "v": 110
+      },
+      {
+        "t": 1.0,
+        "v": 215
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": true,
+    "amplitude": 0.06,
+    "frequency": 6.0
+  }
+}

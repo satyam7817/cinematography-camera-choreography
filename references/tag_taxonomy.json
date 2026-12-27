@@ -1,0 +1,466 @@
+{
+  "[ACTION]": [
+    "anime_sakuga_dive",
+    "arc_180_confrontation",
+    "bullet_time_freeze_orbit",
+    "chase_leading_front",
+    "chase_low_rear_sprint",
+    "chase_rear_follow",
+    "chase_side_parallel",
+    "chase_weaving_slalom",
+    "crane_over_barrier",
+    "diagonal_dolly",
+    "dolly_push_in_fast",
+    "fpv_cliff_drop_dive",
+    "fpv_drone_dive",
+    "fpv_gap_flythrough",
+    "fpv_power_loop",
+    "handheld_chaotic_combat",
+    "impact_shake_hit",
+    "inception_barrel_roll_360",
+    "low_angle_orbit",
+    "move_whip_pan_transition_pair",
+    "oner_battlefield_extraction_15s",
+    "oner_battlefield_weave",
+    "oner_corridor_gauntlet_14s",
+    "oner_dojo_duel_climax_15s",
+    "oner_fpv_canyon_gauntlet_14s",
+    "oner_hallway_brawl",
+    "oner_rooftop_escape_drop_14s",
+    "oner_rooftop_parkour",
+    "oner_room_breach_360",
+    "oner_stairwell_spiral",
+    "oner_stairwell_vertical_siege_15s",
+    "oner_tactical_clear_sweep_14s",
+    "orbit_360_classic",
+    "orbit_360_fast_action",
+    "pedestal_up",
+    "pov_falling_tumble",
+    "pov_first_person_sprint",
+    "speed_ramp_rush",
+    "vehicle_drift_apex_pan",
+    "vehicle_russian_arm_sweep",
+    "whip_pan",
+    "whip_tilt"
+  ],
+  "[AERIAL]": [
+    "aerial_flyover",
+    "drone_corkscrew_climb",
+    "drone_low_skim_chase",
+    "drone_orbit_poi",
+    "drone_reveal_rise",
+    "drone_topdown_pullaway",
+    "fpv_cliff_drop_dive",
+    "fpv_drone_dive"
+  ],
+  "[ANGLE]": [
+    "angle_cowboy_hero_standoff",
+    "angle_detail_ecu_prop",
+    "angle_ots_dialogue_180"
+  ],
+  "[ANIME]": [
+    "anime_sakuga_dive",
+    "bullet_time_freeze_orbit",
+    "chase_low_rear_sprint",
+    "crash_zoom_in",
+    "dolly_push_in_fast",
+    "drone_corkscrew_climb",
+    "dutch_roll",
+    "fpv_power_loop",
+    "impact_shake_hit",
+    "inception_barrel_roll_360",
+    "oner_dojo_duel_climax_15s",
+    "oner_rooftop_escape_drop_14s",
+    "oner_rooftop_parkour",
+    "oner_window_pass_through",
+    "orbit_360_classic",
+    "orbit_360_fast_action",
+    "overhead_spin_godview",
+    "speed_ramp_rush",
+    "spiral_orbit_rise",
+    "whip_pan",
+    "whip_tilt"
+  ],
+  "[CHARACTER]": [
+    "move_dan_mace_back_follow_24mm",
+    "move_dan_mace_front_follow_24mm"
+  ],
+  "[CHASE-ACTION]": [
+    "chase_low_rear_sprint",
+    "chase_overtake_pass",
+    "chase_rear_follow",
+    "chase_side_parallel",
+    "chase_weaving_slalom",
+    "drone_low_skim_chase",
+    "fpv_drone_dive",
+    "fpv_gap_flythrough",
+    "handheld_chaotic_combat",
+    "oner_alley_to_street_ambush_13s",
+    "oner_epic_highway_pursuit_14s",
+    "oner_rooftop_escape_drop_14s",
+    "oner_rooftop_parkour",
+    "oner_stairwell_spiral",
+    "speed_ramp_rush",
+    "vehicle_russian_arm_sweep",
+    "vehicle_wheel_arch_low"
+  ],
+  "[CHASE]": [
+    "aerial_flyover",
+    "chase_leading_front",
+    "chase_low_rear_sprint",
+    "chase_overtake_pass",
+    "chase_rear_follow",
+    "chase_side_parallel",
+    "chase_weaving_slalom",
+    "drone_low_skim_chase",
+    "low_worm_eye_stalk",
+    "oner_alley_to_street_ambush_13s",
+    "oner_cockpit_to_chase",
+    "oner_stairwell_spiral",
+    "oner_stairwell_vertical_siege_15s",
+    "pov_first_person_sprint",
+    "snorricam_body_mount",
+    "vehicle_drift_apex_pan",
+    "vehicle_hood_mount",
+    "vehicle_russian_arm_sweep",
+    "vehicle_wheel_arch_low"
+  ],
+  "[CINEMATIC]": [
+    "move_foreground_parallax_reveal"
+  ],
+  "[COMBAT]": [
+    "angle_cowboy_hero_standoff",
+    "anime_sakuga_dive",
+    "arc_180_confrontation",
+    "bullet_time_freeze_orbit",
+    "crash_zoom_in",
+    "dolly_push_in_fast",
+    "handheld_chaotic_combat",
+    "impact_shake_hit",
+    "low_angle_orbit",
+    "oner_battlefield_extraction_15s",
+    "oner_battlefield_weave",
+    "oner_corridor_gauntlet_14s",
+    "oner_dojo_duel_climax_15s",
+    "oner_hallway_brawl",
+    "oner_room_breach_360",
+    "oner_stairwell_vertical_siege_15s",
+    "oner_tactical_clear_sweep_14s",
+    "orbit_360_fast_action",
+    "speed_ramp_rush",
+    "whip_pan"
+  ],
+  "[COMEDY]": [
+    "crash_zoom_in"
+  ],
+  "[COMPOSITION]": [
+    "static_locked"
+  ],
+  "[CONTINUITY]": [
+    "angle_ots_dialogue_180"
+  ],
+  "[COWBOY]": [
+    "angle_cowboy_hero_standoff"
+  ],
+  "[DETAIL]": [
+    "angle_detail_ecu_prop"
+  ],
+  "[DIALOGUE]": [
+    "angle_ots_dialogue_180",
+    "arc_90_hero",
+    "diagonal_dolly",
+    "dolly_push_in_slow",
+    "handheld_subtle_dialogue",
+    "oner_courtyard_conspiracy_13s",
+    "oner_walk_and_talk",
+    "over_shoulder_push",
+    "pan_slow",
+    "rack_focus_shift",
+    "static_locked",
+    "steadicam_oner_follow",
+    "truck_parallel",
+    "vehicle_hood_mount",
+    "zoom_slow_in"
+  ],
+  "[DISORIENTATION]": [
+    "dolly_zoom_vertigo_in",
+    "dolly_zoom_vertigo_out",
+    "dutch_roll",
+    "inception_barrel_roll_360",
+    "overhead_spin_godview",
+    "pov_falling_tumble",
+    "snorricam_body_mount"
+  ],
+  "[DOCUMENTARY]": [
+    "move_dan_mace_front_follow_24mm",
+    "move_tripod_match_cut_before_after"
+  ],
+  "[DOLLY]": [
+    "move_foreground_parallax_reveal"
+  ],
+  "[DRONE]": [
+    "drone_corkscrew_climb",
+    "drone_low_skim_chase",
+    "drone_orbit_poi",
+    "drone_reveal_rise",
+    "drone_topdown_pullaway",
+    "fpv_cliff_drop_dive",
+    "fpv_drone_dive",
+    "fpv_gap_flythrough",
+    "fpv_power_loop",
+    "oner_epic_highway_pursuit_14s",
+    "oner_fpv_canyon_gauntlet_14s"
+  ],
+  "[DYNAMIC]": [
+    "diagonal_dolly"
+  ],
+  "[ECU]": [
+    "angle_detail_ecu_prop"
+  ],
+  "[EMOTIONAL]": [
+    "chase_leading_front",
+    "crane_up_pullback",
+    "dolly_pull_out",
+    "dolly_push_in_slow",
+    "dolly_zoom_vertigo_in",
+    "handheld_subtle_dialogue",
+    "oner_courtyard_conspiracy_13s",
+    "over_shoulder_push"
+  ],
+  "[ENDING]": [
+    "crane_up_pullback",
+    "dolly_pull_out",
+    "drone_topdown_pullaway",
+    "overhead_spin_godview",
+    "zoom_slow_out"
+  ],
+  "[ESTABLISHING]": [
+    "aerial_flyover",
+    "birds_eye_descend",
+    "crane_down_arrival",
+    "crane_over_barrier",
+    "crane_up_pullback",
+    "drone_orbit_poi",
+    "drone_reveal_rise",
+    "oner_walk_and_talk",
+    "pan_slow",
+    "spiral_orbit_rise",
+    "steadicam_oner_follow",
+    "tilt_down",
+    "tilt_up_reveal",
+    "truck_parallel"
+  ],
+  "[FPV]": [
+    "chase_weaving_slalom",
+    "fpv_cliff_drop_dive",
+    "fpv_drone_dive",
+    "fpv_gap_flythrough",
+    "fpv_power_loop",
+    "oner_fpv_canyon_gauntlet_14s"
+  ],
+  "[GOLDEN-HOUR]": [
+    "move_dan_mace_back_follow_24mm",
+    "move_dan_mace_front_follow_24mm"
+  ],
+  "[GROUNDING]": [
+    "pedestal_down"
+  ],
+  "[HEROIC]": [
+    "anime_sakuga_dive",
+    "arc_90_hero",
+    "drone_orbit_poi",
+    "low_angle_orbit",
+    "orbit_360_classic",
+    "pedestal_up",
+    "spiral_orbit_rise",
+    "tilt_up_reveal"
+  ],
+  "[HORROR]": [
+    "crash_zoom_in",
+    "dolly_zoom_vertigo_in",
+    "dolly_zoom_vertigo_out",
+    "dutch_roll",
+    "horror_creep_peek",
+    "low_worm_eye_stalk",
+    "overhead_spin_godview",
+    "pov_falling_tumble",
+    "snorricam_body_mount",
+    "zoom_slow_in"
+  ],
+  "[IMMERSIVE]": [
+    "handheld_chaotic_combat",
+    "handheld_subtle_dialogue",
+    "oner_battlefield_extraction_15s",
+    "oner_battlefield_weave",
+    "pov_first_person_sprint",
+    "steadicam_oner_follow"
+  ],
+  "[ISOLATION]": [
+    "drone_topdown_pullaway",
+    "zoom_slow_out"
+  ],
+  "[LONG-TAKE]": [
+    "oner_alley_to_street_ambush_13s",
+    "oner_battlefield_extraction_15s",
+    "oner_battlefield_weave",
+    "oner_cockpit_to_chase",
+    "oner_corridor_gauntlet_14s",
+    "oner_courtyard_conspiracy_13s",
+    "oner_dojo_duel_climax_15s",
+    "oner_epic_highway_pursuit_14s",
+    "oner_fpv_canyon_gauntlet_14s",
+    "oner_hallway_brawl",
+    "oner_rooftop_escape_drop_14s",
+    "oner_rooftop_parkour",
+    "oner_room_breach_360",
+    "oner_stairwell_spiral",
+    "oner_stairwell_vertical_siege_15s",
+    "oner_tactical_clear_sweep_14s",
+    "oner_walk_and_talk",
+    "oner_window_pass_through"
+  ],
+  "[MATCH-CUT]": [
+    "move_tripod_match_cut_before_after"
+  ],
+  "[MOTIVATED]": [
+    "move_motivated_doorway_follow"
+  ],
+  "[ONER]": [
+    "oner_alley_to_street_ambush_13s",
+    "oner_battlefield_extraction_15s",
+    "oner_battlefield_weave",
+    "oner_cockpit_to_chase",
+    "oner_corridor_gauntlet_14s",
+    "oner_courtyard_conspiracy_13s",
+    "oner_dojo_duel_climax_15s",
+    "oner_epic_highway_pursuit_14s",
+    "oner_fpv_canyon_gauntlet_14s",
+    "oner_hallway_brawl",
+    "oner_rooftop_escape_drop_14s",
+    "oner_rooftop_parkour",
+    "oner_room_breach_360",
+    "oner_stairwell_spiral",
+    "oner_stairwell_vertical_siege_15s",
+    "oner_tactical_clear_sweep_14s",
+    "oner_walk_and_talk",
+    "oner_window_pass_through",
+    "steadicam_oner_follow"
+  ],
+  "[OPENING]": [
+    "crane_down_arrival"
+  ],
+  "[OTS]": [
+    "angle_ots_dialogue_180"
+  ],
+  "[PAN]": [
+    "move_whip_pan_transition_pair"
+  ],
+  "[PARALLAX]": [
+    "move_foreground_parallax_reveal",
+    "truck_parallel"
+  ],
+  "[POV]": [
+    "pov_falling_tumble",
+    "pov_first_person_sprint",
+    "snorricam_body_mount",
+    "vehicle_hood_mount"
+  ],
+  "[REVEAL]": [
+    "arc_90_hero",
+    "crane_down_arrival",
+    "crane_over_barrier",
+    "dolly_pull_out",
+    "drone_reveal_rise",
+    "horror_creep_peek",
+    "move_dan_mace_back_follow_24mm",
+    "move_foreground_parallax_reveal",
+    "move_motivated_doorway_follow",
+    "pan_slow",
+    "pedestal_down",
+    "pedestal_up",
+    "rack_focus_shift",
+    "spiral_orbit_rise",
+    "tilt_down",
+    "tilt_up_reveal",
+    "truck_reveal_wipe",
+    "zoom_slow_out"
+  ],
+  "[SHOWCASE]": [
+    "orbit_360_classic",
+    "probe_macro_flythrough"
+  ],
+  "[STATIC]": [
+    "move_tripod_match_cut_before_after",
+    "static_locked"
+  ],
+  "[STEADICAM]": [
+    "move_motivated_doorway_follow"
+  ],
+  "[STORY]": [
+    "angle_detail_ecu_prop"
+  ],
+  "[TACTICAL]": [
+    "birds_eye_descend",
+    "oner_room_breach_360",
+    "oner_tactical_clear_sweep_14s"
+  ],
+  "[TENSION]": [
+    "angle_cowboy_hero_standoff",
+    "angle_detail_ecu_prop",
+    "arc_180_confrontation",
+    "birds_eye_descend",
+    "dolly_push_in_slow",
+    "dolly_zoom_vertigo_in",
+    "dolly_zoom_vertigo_out",
+    "dutch_roll",
+    "horror_creep_peek",
+    "low_worm_eye_stalk",
+    "oner_alley_to_street_ambush_13s",
+    "oner_courtyard_conspiracy_13s",
+    "over_shoulder_push",
+    "pedestal_down",
+    "rack_focus_shift",
+    "static_locked",
+    "tilt_down",
+    "truck_reveal_wipe",
+    "zoom_slow_in"
+  ],
+  "[TRACKING]": [
+    "move_dan_mace_back_follow_24mm",
+    "move_dan_mace_front_follow_24mm",
+    "move_motivated_doorway_follow"
+  ],
+  "[TRANSITION]": [
+    "move_tripod_match_cut_before_after",
+    "move_whip_pan_transition_pair",
+    "oner_window_pass_through",
+    "probe_macro_flythrough",
+    "truck_reveal_wipe",
+    "whip_pan",
+    "whip_tilt"
+  ],
+  "[VEHICLE]": [
+    "chase_overtake_pass",
+    "drone_low_skim_chase",
+    "oner_cockpit_to_chase",
+    "oner_epic_highway_pursuit_14s",
+    "vehicle_drift_apex_pan",
+    "vehicle_hood_mount",
+    "vehicle_russian_arm_sweep",
+    "vehicle_wheel_arch_low"
+  ],
+  "[VFX]": [
+    "bullet_time_freeze_orbit",
+    "drone_corkscrew_climb",
+    "inception_barrel_roll_360",
+    "oner_cockpit_to_chase",
+    "oner_window_pass_through",
+    "probe_macro_flythrough"
+  ],
+  "[WESTERN]": [
+    "angle_cowboy_hero_standoff"
+  ],
+  "[WHIP-PAN]": [
+    "move_whip_pan_transition_pair"
+  ]
+}

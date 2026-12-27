@@ -1,0 +1,136 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "vehicle_wheel_arch_low",
+  "name": "Car Wheel-Arch / Bumper Road Rush",
+  "category": "Vehicle & POV Rigs",
+  "tags": [
+    "[VEHICLE]",
+    "[CHASE]",
+    "[CHASE-ACTION]"
+  ],
+  "description": "Inches above the asphalt beside the spinning front tire for raw 80 km/h highway speed.",
+  "cinematography": {
+    "shot_size": "Low Angle",
+    "lens_mm": 16,
+    "rig_type": "Vehicle Hard-Mount",
+    "motivation": "Subject-Motivated Follow",
+    "lighting_preset": "cyber_practical",
+    "continuity_rule": "Maintain Screen Direction",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "city_street_chase",
+    "subject_motion": "car_drive_z",
+    "world_scroll_mps": 16.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 24.0,
+    "world_travel_length_m": 80.0,
+    "camera_avg_speed_mps": 22.86,
+    "camera_avg_speed_kmh": 82.3,
+    "subject_type": "sports_car",
+    "subject_scale_m": 4.45,
+    "subject_speed_mps": 22.2,
+    "subject_speed_kmh": 79.9
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 3.5,
+  "fps": 24,
+  "easing": "linear",
+  "subject_motion": "car_drive_z",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          1.35,
+          0.36,
+          11.2
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          1.35,
+          0.36,
+          -0.8
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          1.35,
+          0.36,
+          -12.8
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0.2,
+          0.65,
+          5.0
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          0.2,
+          0.65,
+          -7.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0.2,
+          0.65,
+          -19.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 74
+      },
+      {
+        "t": 1.0,
+        "v": 74
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": -5
+      },
+      {
+        "t": 1.0,
+        "v": -5
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

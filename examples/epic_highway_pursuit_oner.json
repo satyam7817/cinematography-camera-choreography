@@ -1,0 +1,290 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "oner_epic_highway_pursuit_14s",
+  "name": "EPIC 18s Multi-Zone Highway Pursuit Oner",
+  "category": "Long One-Shot / Oner",
+  "tags": [
+    "[ONER]",
+    "[LONG-TAKE]",
+    "[CHASE-ACTION]",
+    "[VEHICLE]",
+    "[DRONE]"
+  ],
+  "description": "18s 100 km/h expressway oner: hood-mount peering into transparent glass cockpit -> door pullout -> wheel-arch -> cranes over cable bridge & diverse skyline.",
+  "cinematography": {
+    "shot_size": "High Angle",
+    "lens_mm": 21,
+    "rig_type": "FPV / Cinema Drone",
+    "motivation": "Spatial Geography & Scale",
+    "lighting_preset": "cyber_practical",
+    "continuity_rule": "Continuous Move (Safe Line-Cross)",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "city_street_chase",
+    "subject_motion": "car_drive_z_long",
+    "world_scroll_mps": 26.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 45.72,
+    "world_travel_length_m": 513.72,
+    "camera_avg_speed_mps": 28.54,
+    "camera_avg_speed_kmh": 102.7,
+    "subject_type": "sports_car",
+    "subject_scale_m": 4.45,
+    "subject_speed_mps": 27.8,
+    "subject_speed_kmh": 100.1
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 18.0,
+  "fps": 24,
+  "easing": "linear",
+  "subject_motion": "car_drive_z_long",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          0.35,
+          1.18,
+          13.5
+        ]
+      },
+      {
+        "t": 0.125,
+        "v": [
+          1.8,
+          1.1,
+          9.2
+        ]
+      },
+      {
+        "t": 0.25,
+        "v": [
+          1.55,
+          0.4,
+          4.8
+        ]
+      },
+      {
+        "t": 0.375,
+        "v": [
+          4.2,
+          1.4,
+          0.5
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          5.8,
+          5.2,
+          -4.5
+        ]
+      },
+      {
+        "t": 0.625,
+        "v": [
+          0.8,
+          7.8,
+          -9.5
+        ]
+      },
+      {
+        "t": 0.75,
+        "v": [
+          -3.4,
+          3.2,
+          -14.0
+        ]
+      },
+      {
+        "t": 0.875,
+        "v": [
+          -1.2,
+          0.95,
+          -18.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0.4,
+          1.25,
+          -22.5
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.0,
+          15.0
+        ]
+      },
+      {
+        "t": 0.125,
+        "v": [
+          0,
+          0.9,
+          10.5
+        ]
+      },
+      {
+        "t": 0.25,
+        "v": [
+          0,
+          0.6,
+          6.0
+        ]
+      },
+      {
+        "t": 0.375,
+        "v": [
+          0,
+          0.85,
+          1.5
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          0,
+          0.85,
+          -3.5
+        ]
+      },
+      {
+        "t": 0.625,
+        "v": [
+          0,
+          0.85,
+          -8.5
+        ]
+      },
+      {
+        "t": 0.75,
+        "v": [
+          0,
+          0.85,
+          -13.5
+        ]
+      },
+      {
+        "t": 0.875,
+        "v": [
+          0,
+          0.85,
+          -18.5
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          0.85,
+          -23.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 46
+      },
+      {
+        "t": 0.125,
+        "v": 54
+      },
+      {
+        "t": 0.25,
+        "v": 74
+      },
+      {
+        "t": 0.375,
+        "v": 56
+      },
+      {
+        "t": 0.5,
+        "v": 50
+      },
+      {
+        "t": 0.625,
+        "v": 62
+      },
+      {
+        "t": 0.75,
+        "v": 68
+      },
+      {
+        "t": 0.875,
+        "v": 64
+      },
+      {
+        "t": 1.0,
+        "v": 58
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 0.125,
+        "v": -6
+      },
+      {
+        "t": 0.25,
+        "v": -8
+      },
+      {
+        "t": 0.375,
+        "v": 6
+      },
+      {
+        "t": 0.5,
+        "v": 10
+      },
+      {
+        "t": 0.625,
+        "v": -8
+      },
+      {
+        "t": 0.75,
+        "v": 12
+      },
+      {
+        "t": 0.875,
+        "v": -4
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

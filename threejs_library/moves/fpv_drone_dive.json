@@ -1,0 +1,166 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "fpv_drone_dive",
+  "name": "FPV High-Speed Dive & Level-Out",
+  "category": "Cinema Drone & FPV",
+  "tags": [
+    "[FPV]",
+    "[DRONE]",
+    "[AERIAL]",
+    "[ACTION]",
+    "[CHASE-ACTION]"
+  ],
+  "description": "Plunges steeply down the canyon monolith, banks aggressively, and levels out.",
+  "cinematography": {
+    "shot_size": "POV / Subjective",
+    "lens_mm": 14,
+    "rig_type": "FPV / Cinema Drone",
+    "motivation": "Spatial Geography & Scale",
+    "lighting_preset": "golden_hour",
+    "continuity_rule": "30\u00b0+ Angle Shift Ready",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "canyon_fpv_course",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 22.04,
+    "world_travel_length_m": 22.04,
+    "camera_avg_speed_mps": 7.35,
+    "camera_avg_speed_kmh": 26.5,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 3.0,
+  "fps": 24,
+  "easing": "easeInOutQuad",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          6.0,
+          12.0,
+          10.0
+        ]
+      },
+      {
+        "t": 0.3333,
+        "v": [
+          2.8,
+          5.2,
+          5.0
+        ]
+      },
+      {
+        "t": 0.6667,
+        "v": [
+          1.4,
+          1.4,
+          1.8
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          -2.5,
+          1.8,
+          -5.0
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.6,
+          0
+        ]
+      },
+      {
+        "t": 0.3333,
+        "v": [
+          0,
+          1.6,
+          0
+        ]
+      },
+      {
+        "t": 0.6667,
+        "v": [
+          0,
+          1.6,
+          -1.5
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.6,
+          -6.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 78
+      },
+      {
+        "t": 0.5,
+        "v": 84
+      },
+      {
+        "t": 1.0,
+        "v": 76
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 0.3333,
+        "v": -28
+      },
+      {
+        "t": 0.6667,
+        "v": 22
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

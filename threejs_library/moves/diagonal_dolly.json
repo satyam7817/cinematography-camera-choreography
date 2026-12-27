@@ -1,0 +1,120 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "diagonal_dolly",
+  "name": "Diagonal Push + Truck",
+  "category": "Dolly, Truck & Pedestal",
+  "tags": [
+    "[ACTION]",
+    "[DIALOGUE]",
+    "[DYNAMIC]"
+  ],
+  "description": "Combines forward dolly with lateral trucking for an energetic three-quarter approach.",
+  "cinematography": {
+    "shot_size": "Medium",
+    "lens_mm": 31,
+    "rig_type": "Dolly / Track",
+    "motivation": "Emotional Framing & Tension",
+    "lighting_preset": "golden_hour",
+    "continuity_rule": "180\u00b0 Axis Safe + 30\u00b0 Cut Ready",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "dialogue_cafe_studio",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 6.05,
+    "world_travel_length_m": 6.05,
+    "camera_avg_speed_mps": 1.73,
+    "camera_avg_speed_kmh": 6.2,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 3.5,
+  "fps": 24,
+  "easing": "easeInOutCubic",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          -3.8,
+          1.5,
+          5.8
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          1.2,
+          1.55,
+          2.4
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.4,
+          0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.5,
+          0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 44
+      },
+      {
+        "t": 1.0,
+        "v": 40
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Multi-Angle Shot Sequence Choreography (v1.6)",
+  "type": "object",
+  "required": [
+    "schema",
+    "sequence_id",
+    "scene_preset",
+    "lighting_preset",
+    "axis_180_side",
+    "shots"
+  ],
+  "properties": {
+    "schema": {
+      "const": "cinematography-shot-sequence/v1.6"
+    },
+    "sequence_id": {
+      "type": "string"
+    },
+    "scene_preset": {
+      "type": "string"
+    },
+    "lighting_preset": {
+      "enum": [
+        "rembrandt",
+        "golden_hour",
+        "split_drama",
+        "cyber_practical"
+      ]
+    },
+    "axis_180_side": {
+      "enum": [
+        "positive_z",
+        "negative_z"
+      ]
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "shot_number",
+          "shot_size",
+          "move_id",
+          "lens_mm",
+          "fov_deg",
+          "azimuth_deg",
+          "distance_m",
+          "duration_sec",
+          "motivation",
+          "shake_enabled"
+        ],
+        "properties": {
+          "shot_number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "shot_size": {
+            "enum": [
+              "Wide / Establishing",
+              "Long (Full Body)",
+              "Medium",
+              "Cowboy (Mid-Thigh)",
+              "Over-the-Shoulder (OTS)",
+              "Tight / Close-Up",
+              "Detail / Extreme CU",
+              "Low Angle",
+              "High Angle",
+              "Dutch Angle",
+              "POV / Subjective",
+              "Cutaway"
+            ]
+          },
+          "move_id": {
+            "type": "string"
+          },
+          "lens_mm": {
+            "type": "integer",
+            "minimum": 8,
+            "maximum": 300
+          },
+          "fov_deg": {
+            "type": "number",
+            "minimum": 8,
+            "maximum": 120
+          },
+          "azimuth_deg": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "exclusiveMaximum": 180
+          },
+          "distance_m": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "duration_sec": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "motivation": {
+            "type": "string"
+          },
+          "shake_enabled": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "vehicle_hood_mount",
+  "name": "Car Hood-Mount Facing Windshield",
+  "category": "Vehicle & POV Rigs",
+  "tags": [
+    "[VEHICLE]",
+    "[CHASE]",
+    "[DIALOGUE]",
+    "[POV]"
+  ],
+  "description": "Rigidly bolted to the sports car hood looking through transparent tinted glass at the driver & glowing dashboard.",
+  "cinematography": {
+    "shot_size": "POV / Subjective",
+    "lens_mm": 27,
+    "rig_type": "Vehicle Hard-Mount",
+    "motivation": "Subject-Motivated Follow",
+    "lighting_preset": "cyber_practical",
+    "continuity_rule": "Maintain Screen Direction",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "city_street_chase",
+    "subject_motion": "car_drive_z",
+    "world_scroll_mps": 16.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 24.0,
+    "world_travel_length_m": 88.0,
+    "camera_avg_speed_mps": 22.0,
+    "camera_avg_speed_kmh": 79.2,
+    "subject_type": "sports_car",
+    "subject_scale_m": 4.45,
+    "subject_speed_mps": 22.2,
+    "subject_speed_kmh": 79.9
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 4.0,
+  "fps": 24,
+  "easing": "linear",
+  "subject_motion": "car_drive_z",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          0.35,
+          1.18,
+          8.2
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          0.35,
+          1.18,
+          -3.8
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0.35,
+          1.18,
+          -15.8
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.0,
+          10.0
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          0,
+          1.0,
+          -2.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.0,
+          -14.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 48
+      },
+      {
+        "t": 1.0,
+        "v": 48
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

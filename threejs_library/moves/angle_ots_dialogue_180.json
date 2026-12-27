@@ -1,0 +1,121 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "angle_ots_dialogue_180",
+  "name": "Over-the-Shoulder (OTS) 180\u00b0 Dialogue",
+  "category": "Cinematography & Angles",
+  "tags": [
+    "[ANGLE]",
+    "[OTS]",
+    "[DIALOGUE]",
+    "[CONTINUITY]"
+  ],
+  "description": "Classic over-the-shoulder framing staying strictly on one side of the 180\u00b0 axis with subtle conversational drift.",
+  "cinematography": {
+    "shot_size": "Over-the-Shoulder (OTS)",
+    "lens_mm": 42,
+    "rig_type": "Dolly / Track",
+    "motivation": "Intimate Dialogue Perspective",
+    "lighting_preset": "rembrandt",
+    "continuity_rule": "180\u00b0 Axis Safe + 30\u00b0 Cut Ready",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "dialogue_cafe_studio",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 0.36,
+    "world_travel_length_m": 0.36,
+    "camera_avg_speed_mps": 0.07,
+    "camera_avg_speed_kmh": 0.3,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 5.0,
+  "fps": 24,
+  "easing": "easeInOutSine",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          -1.35,
+          1.52,
+          2.15
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          -1.15,
+          1.52,
+          1.85
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0.35,
+          1.48,
+          -0.45
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0.35,
+          1.48,
+          -0.45
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 32
+      },
+      {
+        "t": 1.0,
+        "v": 32
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

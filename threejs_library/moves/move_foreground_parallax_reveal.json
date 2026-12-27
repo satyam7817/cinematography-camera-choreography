@@ -1,0 +1,153 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "move_foreground_parallax_reveal",
+  "name": "Foreground Parallax Pillar Reveal",
+  "category": "Cinematography & Angles",
+  "tags": [
+    "[DOLLY]",
+    "[PARALLAX]",
+    "[REVEAL]",
+    "[CINEMATIC]"
+  ],
+  "description": "Smooth lateral dolly gliding past foreground architectural columns to create rich 3D parallax depth into the subject.",
+  "cinematography": {
+    "shot_size": "Wide / Establishing",
+    "lens_mm": 30,
+    "rig_type": "Dolly / Track",
+    "motivation": "Reveal / Foreground Parallax Depth",
+    "lighting_preset": "golden_hour",
+    "continuity_rule": "Maintain Screen Direction",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "dialogue_cafe_studio",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 12.02,
+    "world_travel_length_m": 12.02,
+    "camera_avg_speed_mps": 2.19,
+    "camera_avg_speed_kmh": 7.9,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 5.5,
+  "fps": 24,
+  "easing": "easeInOutCubic",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          -6.2,
+          1.55,
+          5.2
+        ]
+      },
+      {
+        "t": 0.3333,
+        "v": [
+          -2.0,
+          1.55,
+          4.9
+        ]
+      },
+      {
+        "t": 0.6667,
+        "v": [
+          2.4,
+          1.55,
+          4.7
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          5.8,
+          1.55,
+          4.9
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0.0,
+          1.45,
+          0.0
+        ]
+      },
+      {
+        "t": 0.3333,
+        "v": [
+          0.0,
+          1.45,
+          0.0
+        ]
+      },
+      {
+        "t": 0.6667,
+        "v": [
+          0.0,
+          1.45,
+          0.0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0.0,
+          1.45,
+          0.0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 44
+      },
+      {
+        "t": 1.0,
+        "v": 42
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

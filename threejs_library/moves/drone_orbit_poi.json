@@ -1,0 +1,193 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "drone_orbit_poi",
+  "name": "High-Altitude Drone POI Orbit",
+  "category": "Cinema Drone & FPV",
+  "tags": [
+    "[DRONE]",
+    "[AERIAL]",
+    "[ESTABLISHING]",
+    "[HEROIC]"
+  ],
+  "description": "Wide, silky-smooth elevated 180-degree drone orbit locked on the curved canyon arch.",
+  "cinematography": {
+    "shot_size": "Wide / Establishing",
+    "lens_mm": 26,
+    "rig_type": "FPV / Cinema Drone",
+    "motivation": "Spatial Geography & Scale",
+    "lighting_preset": "golden_hour",
+    "continuity_rule": "Continuous Move (Safe Line-Cross)",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "canyon_fpv_course",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 29.72,
+    "world_travel_length_m": 29.72,
+    "camera_avg_speed_mps": 5.4,
+    "camera_avg_speed_kmh": 19.4,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 5.5,
+  "fps": 24,
+  "easing": "linear",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          -9.5,
+          6.5,
+          0.0
+        ]
+      },
+      {
+        "t": 0.1,
+        "v": [
+          -9.035,
+          6.5,
+          2.936
+        ]
+      },
+      {
+        "t": 0.2,
+        "v": [
+          -7.686,
+          6.5,
+          5.584
+        ]
+      },
+      {
+        "t": 0.3,
+        "v": [
+          -5.584,
+          6.5,
+          7.686
+        ]
+      },
+      {
+        "t": 0.4,
+        "v": [
+          -2.936,
+          6.5,
+          9.035
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          0.0,
+          6.5,
+          9.5
+        ]
+      },
+      {
+        "t": 0.6,
+        "v": [
+          2.936,
+          6.5,
+          9.035
+        ]
+      },
+      {
+        "t": 0.7,
+        "v": [
+          5.584,
+          6.5,
+          7.686
+        ]
+      },
+      {
+        "t": 0.8,
+        "v": [
+          7.686,
+          6.5,
+          5.584
+        ]
+      },
+      {
+        "t": 0.9,
+        "v": [
+          9.035,
+          6.5,
+          2.936
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          9.5,
+          6.5,
+          0.0
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          2.0,
+          0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          2.0,
+          0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 50
+      },
+      {
+        "t": 1.0,
+        "v": 50
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

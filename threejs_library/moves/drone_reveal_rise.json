@@ -1,0 +1,137 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "drone_reveal_rise",
+  "name": "Drone Backward-Up Scenic Reveal",
+  "category": "Cinema Drone & FPV",
+  "tags": [
+    "[DRONE]",
+    "[AERIAL]",
+    "[ESTABLISHING]",
+    "[REVEAL]"
+  ],
+  "description": "Starts close behind rooftop hero, then climbs backward and up to unveil the diverse skyline.",
+  "cinematography": {
+    "shot_size": "Wide / Establishing",
+    "lens_mm": 25,
+    "rig_type": "FPV / Cinema Drone",
+    "motivation": "Reveal / Foreground Parallax Depth",
+    "lighting_preset": "rembrandt",
+    "continuity_rule": "30\u00b0+ Angle Shift Ready",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "rooftop_skyline",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 13.98,
+    "world_travel_length_m": 13.98,
+    "camera_avg_speed_mps": 2.8,
+    "camera_avg_speed_kmh": 10.1,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 5.0,
+  "fps": 24,
+  "easing": "easeInOutCubic",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.6,
+          2.5
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          0,
+          4.5,
+          7.5
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          9.5,
+          14.0
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          1.5,
+          0
+        ]
+      },
+      {
+        "t": 0.5,
+        "v": [
+          0,
+          1.4,
+          0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          1.0,
+          0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 48
+      },
+      {
+        "t": 1.0,
+        "v": 56
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 0
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}

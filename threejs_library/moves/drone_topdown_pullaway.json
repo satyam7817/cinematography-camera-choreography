@@ -1,0 +1,121 @@
+{
+  "schema": "threejs-camera-move/v1.6",
+  "id": "drone_topdown_pullaway",
+  "name": "Drone Nadir 90\u00b0 Rocket Pull-Away",
+  "category": "Cinema Drone & FPV",
+  "tags": [
+    "[DRONE]",
+    "[AERIAL]",
+    "[ENDING]",
+    "[ISOLATION]"
+  ],
+  "description": "Pointed straight down over the canyon landmark, rockets vertically while rotating.",
+  "cinematography": {
+    "shot_size": "Wide / Establishing",
+    "lens_mm": 23,
+    "rig_type": "FPV / Cinema Drone",
+    "motivation": "Spatial Geography & Scale",
+    "lighting_preset": "golden_hour",
+    "continuity_rule": "30\u00b0+ Angle Shift Ready",
+    "shake_policy": "Stabilized / Zero-Shake"
+  },
+  "environment": {
+    "scene_preset": "canyon_fpv_course",
+    "subject_motion": "idle",
+    "world_scroll_mps": 0.0
+  },
+  "kinematics": {
+    "arc_length_parameterized": true,
+    "local_path_length_m": 11.7,
+    "world_travel_length_m": 11.7,
+    "camera_avg_speed_mps": 2.6,
+    "camera_avg_speed_kmh": 9.4,
+    "subject_type": "humanoid",
+    "subject_scale_m": 1.78,
+    "subject_speed_mps": 0.0,
+    "subject_speed_kmh": 0.0
+  },
+  "coordinate_system": {
+    "engine": "three.js",
+    "up": "Y",
+    "handedness": "right",
+    "units": "meters"
+  },
+  "duration_sec": 4.5,
+  "fps": 24,
+  "easing": "easeInOutQuad",
+  "subject_motion": "idle",
+  "tracks": {
+    "position": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          2.8,
+          0.1
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          14.5,
+          0.2
+        ]
+      }
+    ],
+    "target": [
+      {
+        "t": 0.0,
+        "v": [
+          0,
+          0.5,
+          0
+        ]
+      },
+      {
+        "t": 1.0,
+        "v": [
+          0,
+          0.0,
+          0
+        ]
+      }
+    ],
+    "fov": [
+      {
+        "t": 0.0,
+        "v": 52
+      },
+      {
+        "t": 1.0,
+        "v": 58
+      }
+    ],
+    "roll_deg": [
+      {
+        "t": 0.0,
+        "v": 0
+      },
+      {
+        "t": 1.0,
+        "v": 45
+      }
+    ],
+    "time_scale": [
+      {
+        "t": 0.0,
+        "v": 1.0
+      },
+      {
+        "t": 1.0,
+        "v": 1.0
+      }
+    ]
+  },
+  "shake": {
+    "enabled": false,
+    "amplitude": 0.0,
+    "frequency": 0.0
+  }
+}
